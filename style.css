@@ -58,7 +58,7 @@ address { font-style: normal; }
 .features article { border-top: 1px solid var(--hairline); padding-top: 17px; }
 .features h3 { font-size: clamp(17px, 1.65vw, 23px); line-height: 1.35; font-weight: 650; margin-bottom: 10px; }
 .features p { color: var(--muted); font-size: 15px; }
-.gallery { display: grid; grid-template-columns: 1.07fr .88fr 1.05fr; gap: clamp(12px, 2vw, 28px); align-items: end; margin-top: 35px; }
+.gallery { display: grid; grid-template-columns: 1.04fr .86fr 1fr .90fr; gap: clamp(12px, 2vw, 28px); align-items: end; margin-top: 35px; }
 .photo { display: block; }
 .photo span { display: block; overflow: hidden; background: var(--linen); }
 .photo img { width: 100%; height: clamp(220px, 30vw, 455px); object-fit: cover; }
@@ -105,8 +105,6 @@ figcaption { border-bottom: 1px solid var(--hairline); padding: 9px 0; color: va
   .editorial-image { order: 2; }
   .editorial-image img { height: clamp(290px, 95vw, 475px); }
   .gallery { grid-template-columns: 1fr 1fr; align-items: start; }
-  .gallery figure:first-child { grid-column: 1 / -1; }
-  .gallery figure:first-child img { height: 68vw; max-height: 430px; }
-  .gallery figure:nth-child(n+2) img { height: 57vw; }
+  .gallery figure img, .gallery figure:nth-child(2) img { height: 57vw; max-height: 350px; }
   .footer dl div { grid-template-columns: minmax(91px,.39fr) 1fr; }
 }
