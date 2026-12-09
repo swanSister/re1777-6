@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://swansister.github.io/re1777-6/sitemap.xml
